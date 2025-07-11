@@ -24,7 +24,7 @@ const System = () => {
         <Fade direction="up" triggerOnce fraction={0.1}>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
             {stats_Cards.map((card, index) => (
-              <div key={index} className="bg-white p-6 rounded border-gray-600 shadow-xl">
+              <div key={index} className="bg-white p-6 rounded-xl shadow border-gray-600 ">
                 <div className="flex items-center justify-between">
                   <div>
                     <h3 className="text-sm font-medium text-gray-500 mb-1">{card.title}</h3>
@@ -48,7 +48,7 @@ const System = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
           <Fade direction="up" triggerOnce fraction={0.1}>
             <div className="flex flex-col h-full">
-              <div className="bg-white rounded-xl shadow-xl h-full">
+              <div className="bg-white rounded-xl shadow h-full">
                 <div className="p-6">
                   <div className="flex items-center justify-between">
                     <h2 className="text-xl font-semibold text-gray-900">Background Automation Tasks</h2>
@@ -118,7 +118,7 @@ const System = () => {
 
           <Fade direction="up" triggerOnce fraction={0.1}>
             <div className="flex flex-col h-full">
-              <div className="bg-white rounded-lg  shadow-xl h-full">
+              <div className="bg-white rounded-xl shadow h-full">
                 <div className="p-6">
                   <div className="flex items-center justify-between">
                     <h2 className="text-xl font-semibold text-gray-900">System Health</h2>
@@ -156,8 +156,10 @@ const System = () => {
           </Fade>
         </div>
 
+        {/**Background Automation features */}
+
         <Fade direction="up" triggerOnce fraction={0.1}>
-          <div className="mt-8 bg-white rounded-xl shadow-xl">
+          <div className="mt-8 bg-white rounded-xl shadow">
             <div className="p-6">
               <h2 className="text-xl font-semibold text-gray-900">Background Automation Features</h2>
             </div>
