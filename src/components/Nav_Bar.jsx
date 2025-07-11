@@ -17,13 +17,13 @@ const Nav_Bar = () => {
             <Link to="/our_service">Services</Link>
           </li>
           <li className="text-gray-500 cursor-pointer">
-            <Link to="/find worker">Find Workers</Link>
+            <Link to="/featured worker">Find Workers</Link>
           </li>
           <li className="cursor-pointer">
             <Link to="/how it work">How It Works</Link>
           </li>
           <li className="cursor-pointer">
-            <Link to="/contact">Contact</Link>
+            <Link to="/get started">Contact</Link>
           </li>
         </ul>
       </div>

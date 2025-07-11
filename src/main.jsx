@@ -11,6 +11,7 @@ import { RouterProvider, Outlet, createBrowserRouter } from 'react-router-dom';
 import Contact from './components/Contact';
 import Profile from './components/Profile';
 import Join_worker from './components/Join_worker';
+import System from '../src/components/System'
 
 const App_Layout = () => {
   return (
@@ -39,9 +40,6 @@ const appRouter = createBrowserRouter([
       { path: '/profile', 
         element: <Profile /> 
       },
-      { path: '/system', 
-        element: <Profile /> 
-      },
       { path: '/join as worker', 
         element: <Join_worker /> 
       },
@@ -51,7 +49,15 @@ const appRouter = createBrowserRouter([
       { path: '/featured worker', 
         element: <Featured_worker /> 
       },
-      { path: '/get started', element: <Get_Started /> },
+      { path: '/get started', 
+        element: <Get_Started /> 
+      },
+      {
+        path:'/system',
+        element:<System/>
+      }
+    
+     
     ],
     errorElement:<Error/>
   },

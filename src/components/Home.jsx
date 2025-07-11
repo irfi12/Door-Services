@@ -6,6 +6,7 @@ import How_it_work from "./How_it_work";
 import Get_Started from "./Get_Started";
 import Join_worker from "./Join_worker";
 
+
 const Home = () => {
   return (
     <div>

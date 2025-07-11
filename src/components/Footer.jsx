@@ -39,7 +39,7 @@ const Footer = () => {
         </Fade>
 
         {/* Services & Company */}
-        <Fade direction="up" delay={200} triggerOnce className="flex-1 flex justify-center gap-28 text-center">
+        <Fade direction="up" delay={200} triggerOnce className="flex-1 flex justify-center text-center">
           <div>
             <h1 className="text-xl text-justify font-semibold">Services</h1>
             <ul className="space-y-4 mt-4 text-gray-400 text-left">
@@ -67,8 +67,8 @@ const Footer = () => {
 
       {/* Copyright Section */}
       <div className="bg-black text-center text-gray-400 py-4 border-t border-gray-700 text-sm">
-        © {new Date().getFullYear()} DoorServices. All rights reserved |{" "}
-        <a href="#" className="hover:text-white">Privacy Policy</a> |{" "}
+        © {new Date().getFullYear()} DoorServices. All rights reserved |
+        <a href="#" className="hover:text-white">Privacy Policy</a> |
         <a href="#" className="hover:text-white">Terms of Service</a>
       </div>
     </>

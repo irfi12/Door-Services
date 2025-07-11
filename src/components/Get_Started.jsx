@@ -16,7 +16,7 @@ const Get_Started = () => {
             <div className="space-y-6 flex-1 min-w-[250px]">
               <Fade direction="up" delay={100} triggerOnce fraction={0.1}>
                 <div>
-                  <h2 className="font-serif font-semibold">Full Name</h2>
+                  <h2 className="font-sans font-semibold">Full Name</h2>
                   <input
                     type="text"
                     placeholder="Enter your full name"
@@ -26,7 +26,7 @@ const Get_Started = () => {
               </Fade>
               <Fade direction="up" delay={200} triggerOnce fraction={0.1}>
                 <div>
-                  <h2 className="font-serif font-semibold">Phone Number</h2>
+                  <h2 className="font-sans font-semibold">Phone Number</h2>
                   <input
                     type="text"
                     placeholder="Enter your phone number"
@@ -36,7 +36,7 @@ const Get_Started = () => {
               </Fade>
               <Fade direction="up" delay={300} triggerOnce fraction={0.1}>
                 <div>
-                  <h2 className="font-serif font-semibold">Location</h2>
+                  <h2 className="font-sans font-semibold">Location</h2>
                   <input
                     type="text"
                     placeholder="Enter your location"
@@ -50,7 +50,7 @@ const Get_Started = () => {
             <div className="space-y-6 flex-1 min-w-[250px]">
               <Fade direction="up" delay={400} triggerOnce fraction={0.1}>
                 <div>
-                  <h2 className="font-serif font-semibold">Email Address</h2>
+                  <h2 className="font-sans font-semibold">Email Address</h2>
                   <input
                     type="email"
                     placeholder="Enter your email address"
@@ -62,7 +62,7 @@ const Get_Started = () => {
               {/* Service Needed Dropdown */}
               <Fade direction="up" delay={500} triggerOnce fraction={0.1}>
                 <div>
-                  <h2 className="font-serif font-semibold">Service Needed</h2>
+                  <h2 className="font-sans font-semibold">Service Needed</h2>
                   <select className="w-full border px-5 py-2 mt-2 border-gray-400 rounded">
                     <option value="">Select a service</option>
                     <option value="electrician">Electrician</option>
@@ -76,7 +76,7 @@ const Get_Started = () => {
               {/* Urgency Dropdown */}
               <Fade direction="up" delay={600} triggerOnce fraction={0.1}>
                 <div>
-                  <h2 className="font-serif font-semibold">Urgency</h2>
+                  <h2 className="font-sans font-semibold">Urgency</h2>
                   <select className="w-full border px-5 py-2 mt-2 border-gray-400 rounded">
                     <option value="">Select urgency</option>
                     <option value="immediate">Immediate</option>
@@ -91,7 +91,7 @@ const Get_Started = () => {
           {/* Project Description */}
           <Fade direction="up" delay={700} triggerOnce fraction={0.1}>
             <div>
-              <h2 className="font-serif font-semibold">Project Description</h2>
+              <h2 className="font-sans font-semibold">Project Description</h2>
               <textarea
                 placeholder="Describe your project here..."
                 className="w-full h-32 border px-5 py-2 mt-2 border-gray-400 rounded resize-none"
