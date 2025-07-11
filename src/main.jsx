@@ -1,6 +1,6 @@
 import { createRoot } from 'react-dom/client';
 import './index.css';
-import Nav_Bar from '../src/components/Nav_Bar'; // Make sure this exists
+import Nav_Bar from '../src/components/Nav_Bar'; 
 import Home from './components/Home';
 import Our_Services from './components/Services';
 import Featured_worker from './components/Featured_worker';
@@ -27,14 +27,30 @@ const appRouter = createBrowserRouter([
     path: '/',
     element: <App_Layout />,
     children: [
-      { path: '/', element: <Home /> },
-      { path: '/our_service', element: <Our_Services /> },
-      { path: '/contact', element: <Contact /> },
-      { path: '/profile', element: <Profile /> },
-      { path: '/system', element: <Profile /> },
-      { path: '/join as worker', element: <Join_worker /> },
-      { path: '/how it work', element: <How_it_work /> },
-      { path: '/featured worker', element: <Featured_worker /> },
+      { path: '/',
+        element: <Home /> 
+      },
+      { path: '/our_service',
+        element: <Our_Services />
+      },
+      { path: '/contact', 
+        element: <Contact /> 
+      },
+      { path: '/profile', 
+        element: <Profile /> 
+      },
+      { path: '/system', 
+        element: <Profile /> 
+      },
+      { path: '/join as worker', 
+        element: <Join_worker /> 
+      },
+      { path: '/how it work', 
+        element: <How_it_work /> 
+      },
+      { path: '/featured worker', 
+        element: <Featured_worker /> 
+      },
       { path: '/get started', element: <Get_Started /> },
     ],
     errorElement:<Error/>
