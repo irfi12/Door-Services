@@ -12,6 +12,17 @@ import Contact from './components/Contact';
 import Profile from './components/Profile';
 import Join_worker from './components/Join_worker';
 import System from '../src/components/System'
+import Dashboard_Layout from './components/Worker dashboard/Dashboard_Layout';
+import Dashboard_Nav_Bar from './components/Worker dashboard/Dashboard_Nav_Bar';
+import Dashboard from './components/Worker dashboard/Dashboard';
+import Likes from './components/Worker dashboard/Likes';
+import Comments from './components/Worker dashboard/Comments';
+import Analytics from './components/Worker dashboard/Analytics';
+import Content from './components/Worker dashboard/Content';
+import Share from './components/Worker dashboard/Share';
+
+
+
 
 const App_Layout = () => {
   return (
@@ -19,6 +30,7 @@ const App_Layout = () => {
       <Nav_Bar />
       <Outlet />
       <Footer />
+
     </div>
   );
 };
@@ -27,6 +39,7 @@ const appRouter = createBrowserRouter([
   {
     path: '/',
     element: <App_Layout />,
+    errorElement:<Error/>,
     children: [
       { path: '/',
         element: <Home /> 
@@ -55,12 +68,38 @@ const appRouter = createBrowserRouter([
       {
         path:'/system',
         element:<System/>
-      }
-    
-     
+      },
+      
     ],
-    errorElement:<Error/>
+
   },
+   {
+  path: '/dashboard',
+  element: <Dashboard_Layout />,
+  children: [
+    { path: '',
+      element: <Dashboard /> 
+    },
+    { path: 'dashboard_nav_bar', 
+      element: <Dashboard_Nav_Bar /> 
+    },
+    { path: 'likes', 
+      element: <Likes /> },
+    { path: 'comments', element: <Comments /> 
+
+    },
+    { path: 'analytics', 
+      element: <Analytics /> 
+    },
+    { path: 'content', 
+      element: <Content /> 
+    },
+    { path: 'share', 
+      element: <Share /> 
+
+    },
+  ],
+}
 ]);
 
 createRoot(document.getElementById('root')).render(

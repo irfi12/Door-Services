@@ -18,11 +18,10 @@ const Join_Worker = () => {
             Create your professional profile and start connecting <br />
             with customers who need your skills.
           </p>
-        </div>
-
+        </div>  
         <div className="bg-white p-8 rounded-xl shadow-2xl space-x-4 space-y-6">
           <h1 className="text-3xl font-semibold">Create Your Profile</h1>
-          <div className="flex flex-wrap mt-10 gap-10 justify-between">
+          <div className="flex flex-wrap mt-10 gap-10 justify-between"> 
             <div className="space-y-6 flex-1 min-w-[250px]">
               <Fade direction="up" delay={100} triggerOnce fraction={0.1}>
                 <div>

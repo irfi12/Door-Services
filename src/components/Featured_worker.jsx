@@ -3,6 +3,7 @@ import { Fade } from "react-awesome-reveal";
 import photo from "../../src/assets/photo.avif";
 import ReactStars from "react-rating-stars-component";
 import { Star } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 const workers = [
   { name: "Mike Johnson", photo: photo, text: "Construction Specialist", rating: 4.5 },
@@ -11,7 +12,11 @@ const workers = [
   { name: "Emily Smith", photo: photo, text: "Math & Science Tutor", rating: 5.0 },
 ];
 
+
+
 const FeaturedWorker = () => {
+  const navigation=useNavigate();
+
   return (
     <div className="min-h-screen p-10 bg-gray-200">
       <Fade direction="up" triggerOnce fraction={0.1}>
@@ -65,9 +70,11 @@ const FeaturedWorker = () => {
         ))}
       </div>
       <Fade direction="up" triggerOnce fraction={0.1}>
-        <div className="flex justify-center mt-20">
-          <button className="px-6 py-2 bg-red-500 text-white rounded hover:bg-red-600"> View All Workers</button>
+        <div className="flex justify-center mt-20 space-x-4">
+          <button className="px-6 cursor-pointer py-2 bg-red-500 text-white rounded hover:bg-red-600"> View All Workers</button>
+          <button onClick={()=> navigation('/dashboard')} className="px-6 cursor-pointer py-2 bg-red-500 text-white rounded hover:bg-red-600">View Worker Dashboard</button>
         </div>
+        
       </Fade>
     </div>
   );
