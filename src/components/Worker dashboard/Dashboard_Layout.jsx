@@ -6,7 +6,7 @@ import Dashboard_Nav_Bar from './Dashboard_Nav_Bar';
 const Dashboard_Layout = () => {
   return (
     <div className="flex min-h-screen">
-      {/* Sidebar with right border for vertical separation */}
+     
       <Side_Bar />
 
       {/* Main content area */}
@@ -17,7 +17,7 @@ const Dashboard_Layout = () => {
         </div>
 
         {/* Changing content area (Outlet) */}
-        <div className="flex-1 p-11">
+        <div className="flex-1 p-6">
           <Outlet />
         </div>
       </div>
