@@ -38,7 +38,7 @@ const Services = () => {
               <img
                 src={item.picture}
                 alt={item.name}
-                className="w-full h-80 object-cover"
+                className="w-full h-64 sm:h-72 md:h-80 object-cover"
               />
               <div className="p-4 flex flex-col">
                 <h2 className="text-xl font-semibold mb-2">{item.name}</h2>

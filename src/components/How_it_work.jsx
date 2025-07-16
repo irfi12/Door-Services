@@ -13,14 +13,14 @@ const How_it_work = () => {
     <div className="min-h-screen p-6">
       <Fade direction="up" triggerOnce fraction={0.1}>
         <div className="text-center mb-10">
-          <h1 className="text-4xl font-bold mb-2">How it Works</h1>
+          <h1 className="text-3xl md:text-4xl font-bold mb-2">How it Works</h1>
           <p className="text-gray-500">
             Getting professional help for your project is simple and
             straightforward
           </p>
         </div>
       </Fade>
-      <div className="flex mt-20 justify-center space-x-20 ">
+      <div className="flex flex-col md:flex-row mt-10 md:mt-20 justify-center items-center md:space-x-10 space-y-10 md:space-y-0">
         <Fade direction="up" delay={100} triggerOnce fraction={0.1}>
           <div className="flex flex-col items-center text-center w-64">
             <h1 className="p-3 bg-red-500 rounded-full w-16 h-16 text-3xl text-white flex items-center justify-center">
@@ -61,10 +61,10 @@ const How_it_work = () => {
         </Fade>
       </div>
       <Fade direction="up" triggerOnce fraction={0.1}>
-        <div className="bg-[#860d0d] text-white py-20  mt-16 flex justify-center space-x-27 flex-wrap">
+        <div className="bg-[#860d0d] text-white py-10 md:py-20 mt-16 flex flex-wrap justify-center gap-8 md:gap-16">
           {Number.map((item, index) => (
-            <div key={index} className="text-center">
-              <div className="text-4xl font-bold ">{item.number}</div>
+            <div key={index} className="text-center p-4">
+              <div className="text-3xl md:text-4xl font-bold ">{item.number}</div>
               <div className="text-sm mt-2 text-gray-100">{item.text}</div>
             </div>
           ))}

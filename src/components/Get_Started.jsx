@@ -3,17 +3,20 @@ import { Fade } from "react-awesome-reveal";
 
 const Get_Started = () => {
   return (
-    <div className="min-h-screen p-6 bg-gray-200 flex items-center justify-center">
+    <div className="min-h-screen p-4 sm:p-6 md:p-10 bg-gray-200 flex items-center justify-center">
       <Fade direction="up" triggerOnce fraction={0.1}>
-        <div className="bg-white p-8 rounded shadow-2xl  space-y-6">
+        <div className="bg-white p-4 sm:p-6 md:p-10 lg:p-16 rounded-lg shadow-2xl space-y-6 w-full max-w-screen-2xl">
           <div className="text-center mb-4">
-            <h1 className="text-4xl font-bold mb-2">Get Started Today</h1>
+            <h1 className="text-3xl md:text-4xl font-bold mb-2">Get Started Today</h1>
             <p className="text-gray-500">
               Ready to find the perfect professional for your project? Get started now.
             </p>
           </div>
-          <div className="flex flex-wrap mt-20 gap-10 justify-between">
-            <div className="space-y-6 flex-1 min-w-[250px]">
+
+          {/* Form Rows */}
+          <div className="flex flex-col md:flex-row mt-10 md:mt-16 gap-10">
+            {/* Left Column */}
+            <div className="space-y-6 flex-1 min-w-0">
               <Fade direction="up" delay={100} triggerOnce fraction={0.1}>
                 <div>
                   <h2 className="font-sans font-semibold">Full Name</h2>
@@ -47,7 +50,7 @@ const Get_Started = () => {
             </div>
 
             {/* Right Column */}
-            <div className="space-y-6 flex-1 min-w-[250px]">
+            <div className="space-y-6 flex-1 min-w-0">
               <Fade direction="up" delay={400} triggerOnce fraction={0.1}>
                 <div>
                   <h2 className="font-sans font-semibold">Email Address</h2>
@@ -59,7 +62,6 @@ const Get_Started = () => {
                 </div>
               </Fade>
 
-              {/* Service Needed Dropdown */}
               <Fade direction="up" delay={500} triggerOnce fraction={0.1}>
                 <div>
                   <h2 className="font-sans font-semibold">Service Needed</h2>
@@ -73,7 +75,6 @@ const Get_Started = () => {
                 </div>
               </Fade>
 
-              {/* Urgency Dropdown */}
               <Fade direction="up" delay={600} triggerOnce fraction={0.1}>
                 <div>
                   <h2 className="font-sans font-semibold">Urgency</h2>
@@ -88,7 +89,7 @@ const Get_Started = () => {
             </div>
           </div>
 
-          {/* Project Description */}
+          {/* Description Field */}
           <Fade direction="up" delay={700} triggerOnce fraction={0.1}>
             <div>
               <h2 className="font-sans font-semibold">Project Description</h2>
@@ -102,7 +103,7 @@ const Get_Started = () => {
           {/* Submit Button */}
           <Fade direction="up" delay={800} triggerOnce fraction={0.1}>
             <div className="text-center">
-              <button className="bg-red-500 cursor-pointer hover:bg-red-600 text-white py-2 px-90 rounded">
+              <button className="bg-red-500 hover:bg-red-600 text-white py-3 px-6 rounded w-full sm:w-auto">
                 Submit Request
               </button>
             </div>

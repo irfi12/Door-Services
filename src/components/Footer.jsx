@@ -7,14 +7,13 @@ const Footer = () => {
   return (
     <>
       <div className="h-auto bg-black p-10 text-white flex flex-col lg:flex-row justify-between">
-      
         <Fade direction="up" triggerOnce className="flex-1 mb-10 lg:mb-0">
-          <div className="flex flex-col items-start">
+          <div className="flex flex-col items-center lg:items-start">
             <div className="flex items-center space-x-3">
               <img src={Logo_URL} alt="Logo" className="h-10 w-10" />
               <h1 className="text-2xl font-bold text-white">DoorServices</h1>
             </div>
-            <p className="text-white text-justify mt-3">
+            <p className="text-white text-center lg:text-justify mt-3">
               Connecting Skilled Professionals with customers who need <br />
               quality work done. Your trusted platform for finding reliable <br />
               workers.
@@ -39,10 +38,10 @@ const Footer = () => {
         </Fade>
 
         {/* Services & Company */}
-        <Fade direction="up" delay={200} triggerOnce className="flex-1 flex justify-center text-center">
+        <Fade direction="up" delay={200} triggerOnce className="flex-1 flex flex-col md:flex-row justify-center text-center md:text-left space-y-10 md:space-y-0 md:space-x-20">
           <div>
-            <h1 className="text-xl text-justify font-semibold">Services</h1>
-            <ul className="space-y-4 mt-4 text-gray-400 text-left">
+            <h1 className="text-xl font-semibold">Services</h1>
+            <ul className="space-y-4 mt-4 text-gray-400">
               <li className="transition-transform duration-1000 hover:translate-x-3"><a href="#">Construction</a></li>
               <li className="transition-transform duration-1000 hover:translate-x-3"><a href="#">Electrical</a></li>
               <li className="transition-transform duration-1000 hover:translate-x-3"><a href="#">Plumbing</a></li>
@@ -52,8 +51,8 @@ const Footer = () => {
             </ul>
           </div>
           <div>
-            <h1 className="text-xl text-justify font-semibold">Company</h1>
-            <ul className="space-y-4 mt-4 text-gray-400 text-left">
+            <h1 className="text-xl font-semibold">Company</h1>
+            <ul className="space-y-4 mt-4 text-gray-400">
               <li className="transition-transform duration-1000 hover:translate-x-3"><a href="#">About Us</a></li>
               <li className="transition-transform duration-1000 hover:translate-x-3"><a href="#">How It Works</a></li>
               <li className="transition-transform duration-1000 hover:translate-x-3"><a href="#">Pricing</a></li>
