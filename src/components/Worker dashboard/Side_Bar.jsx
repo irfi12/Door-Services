@@ -94,7 +94,7 @@ const Side_Bar = ({ isDark, setIsDark }) => {
               </button>
             </div>
 
-            {/* Dark Mode Toggle Switch */}
+           
             <div className="flex items-center gap-3 mt-6">
               <span className="text-2xl flex items-center gap-5">
                 <MoonIcon size={35} className="text-black dark:text-white" />
