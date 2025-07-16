@@ -5,6 +5,7 @@ import ReactStars from "react-rating-stars-component";
 import { Star } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 
+
 const workers = [
   { name: "Mike Johnson", photo: photo, text: "Construction Specialist", rating: 4.5 },
   { name: "Sarah Lee", photo: photo, text: "Licensed Electrician", rating: 4.0 },
@@ -12,16 +13,14 @@ const workers = [
   { name: "Emily Smith", photo: photo, text: "Math & Science Tutor", rating: 5.0 },
 ];
 
-
-
 const FeaturedWorker = () => {
-  const navigation=useNavigate();
+  const navigation = useNavigate();
 
   return (
-    <div className="min-h-screen p-10 bg-gray-200">
+    <div className="min-h-screen p-6 md:p-10 bg-gray-200">
       <Fade direction="up" triggerOnce fraction={0.1}>
         <div className="text-center mb-10">
-          <h1 className="text-4xl font-bold mb-2">Featured Workers</h1>
+          <h1 className="text-3xl md:text-4xl font-bold mb-2">Featured Workers</h1>
           <p className="text-gray-500">
             Professional workers across multiple industries, ready to help with
             your projects
@@ -32,10 +31,14 @@ const FeaturedWorker = () => {
       {/**Cards Data */}
       <div className="flex flex-wrap justify-center gap-8">
         {workers.map((card, index) => (
-          <Fade direction="up" delay={index * 100} key={index} triggerOnce fraction={0.1}>
-            <div
-              className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition w-75"
-            >
+          <Fade
+            direction="up"
+            delay={index * 100}
+            key={index}
+            triggerOnce
+            fraction={0.1}
+          >
+            <div className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition w-full sm:w-72 md:w-80">
               <img
                 src={card.photo}
                 alt={card.name}
@@ -70,11 +73,18 @@ const FeaturedWorker = () => {
         ))}
       </div>
       <Fade direction="up" triggerOnce fraction={0.1}>
-        <div className="flex justify-center mt-20 space-x-4">
-          <button className="px-6 cursor-pointer py-2 bg-red-500 text-white rounded hover:bg-red-600"> View All Workers</button>
-          <button onClick={()=> navigation('/dashboard')} className="px-6 cursor-pointer py-2 bg-red-500 text-white rounded hover:bg-red-600">View Worker Dashboard</button>
+        <div className="flex flex-col sm:flex-row justify-center mt-10 sm:mt-20 space-y-4 sm:space-y-0 sm:space-x-4">
+         
+          <button className="px-6 cursor-pointer py-2 bg-red-500 text-white rounded hover:bg-red-600">
+            View All Workers
+          </button>
+          <button
+            onClick={() => navigation("/dashboard")}
+            className="px-6 cursor-pointer py-2 bg-red-500 text-white rounded hover:bg-red-600"
+          >
+            View Worker Dashboard
+          </button>
         </div>
-        
       </Fade>
     </div>
   );

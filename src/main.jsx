@@ -15,11 +15,11 @@ import System from '../src/components/System'
 import Dashboard_Layout from './components/Worker dashboard/Dashboard_Layout';
 import Dashboard_Nav_Bar from './components/Worker dashboard/Dashboard_Nav_Bar';
 import Dashboard from './components/Worker dashboard/Dashboard';
-import Likes from './components/Worker dashboard/Likes';
-import Comments from './components/Worker dashboard/Comments';
-import Analytics from './components/Worker dashboard/Analytics';
-import Content from './components/Worker dashboard/Content';
-import Share from './components/Worker dashboard/Share';
+import Setting from './components/Worker dashboard/Setting';
+import Worker from './components/Worker dashboard/Worker';
+import Customers from './components/Worker dashboard/Customer';
+import Worker_order from './components/Worker dashboard/Worker_order';
+import Worker_product from './components/Worker dashboard/Worker_product';
 
 
 
@@ -83,21 +83,26 @@ const appRouter = createBrowserRouter([
     { path: 'dashboard_nav_bar', 
       element: <Dashboard_Nav_Bar /> 
     },
-    { path: 'likes', 
-      element: <Likes /> },
-    { path: 'comments', element: <Comments /> 
+    { path: 'workers', 
+      element: <Worker /> 
+    },
+    { path: 'work_customer', 
+      element: <Customers /> 
+    },
+    { path: 'dashboard-woker-setting', 
+      element: <Setting /> 
 
     },
-    { path: 'analytics', 
-      element: <Analytics /> 
-    },
-    { path: 'content', 
-      element: <Content /> 
-    },
-    { path: 'share', 
-      element: <Share /> 
+     { path: 'worker_order', 
+      element: <Worker_order /> 
 
     },
+    { path: 'worker_product', 
+      element: <Worker_product /> 
+
+    },
+    
+    
   ],
 }
 ]);
