@@ -18,7 +18,7 @@ const Side_Bar = ({ isDark, setIsDark }) => {
           <div className="p-10 flex items-center space-x-4 cursor-pointer">
             <RefreshCcw size={50} className="text-blue-500 dark:text-blue-400" />
            
-            <h1 className="text-2xl font-sans italic">Worker</h1>
+            <h1 className="text-2xl font-sans italic">WORKER</h1>
             
           </div>
           </Fade>
