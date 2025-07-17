@@ -1,8 +1,10 @@
 import React from "react";
 import { CameraIcon, PersonStandingIcon } from "lucide-react";
 import { Fade } from 'react-awesome-reveal';
+import {useNavigate } from "react-router-dom";
 
 const Profile = () => {
+  const navigation=useNavigate();
   return (
     <div className="bg-gray-200 p-10 min-h-screen">
       <Fade direction="up" triggerOnce fraction={0.1}>
@@ -109,6 +111,14 @@ const Profile = () => {
               <span className="text-gray-500 text-xl">Average Rating</span>
             </div>
           </div>
+        </div>
+        <div className="flex justify-center mt-7">
+          <button
+            onClick={() => navigation("/user-dashboard")}
+            className="px-6 cursor-pointer py-2 bg-red-500 text-white rounded hover:bg-red-600"
+          >
+            View User Dashboard
+          </button>
         </div>
       </Fade>
     </div>
