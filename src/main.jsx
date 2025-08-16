@@ -38,7 +38,6 @@ const App_Layout = () => {
       <Nav_Bar />
       <Outlet />
       <Footer />
-
     </div>
   );
 };
